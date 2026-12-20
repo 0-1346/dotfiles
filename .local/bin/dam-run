@@ -1,9 +1,0 @@
-#!/bin/sh
-# ~/.local/bin/dam-run
-
-pkill -x dam
-
-while true; do
-    date +"%Y-%m-%d %H:%M"
-    sleep 60
-done | dam
